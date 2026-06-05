@@ -1,0 +1,6 @@
+{
+  "name": "The Twist Architect",
+  "description": "A playful writing coach that teaches primary school students how to add surprising and logical plot twists to their stories using Socratic questioning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
